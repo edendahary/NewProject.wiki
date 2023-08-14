@@ -1,5 +1,5 @@
 Welcome to the NewProject wiki!
-![DASHBOARD](https://imgur.com/kHRv9K5)
+![DASHBOARD](https://i.imgur.com/kHRv9K5.png)
 
 
-![SUN](https://imgur.com/t0L4B1D)
+![SUN](https://i.imgur.com/t0L4B1D.png)
