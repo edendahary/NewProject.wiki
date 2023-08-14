@@ -1,4 +1,3 @@
-Welcome to the NewProject wiki!
 ![DASHBOARD](https://i.imgur.com/kHRv9K5.png)
 
 The' Dashboard' is a key part of our web application, responsible for displaying and managing event-related data. This Angular component fetches data from various sources, such as NASA and a simulator, and presents it in a user-friendly manner.
